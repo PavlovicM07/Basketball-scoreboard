@@ -1,0 +1,60 @@
+body {
+    margin: 0;
+    background: #0a3d62 ;
+    color: white;
+    font-family: 'Trebuchet MS';
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    background: #1e3799;
+    padding: 40px;
+    border-radius: 10px;
+    width: 400px;
+    
+}
+.team {
+    text-align: center;
+}
+h2 {
+    font-size: 60px;
+    background: black;
+    color: red;
+    margin: 20px;
+}
+button {
+    background: none;
+    color: white;
+    border: 1px solid white;
+    padding: 10px 20px;
+    margin: 5px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+}
+button {
+    background: white;
+    color: #1e3799;
+}
+.shot-clock {
+    margin-top: 25px;
+    background: #1e3799;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    width: 200px;
+}
+.shot-clock h2 {
+    background: black;
+    color: #00ff00;
+    font-size: 50px;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 10px 0;
+}
